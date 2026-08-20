@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wok To Box — Sant Andreu, Barcelona</title>
+<meta name="description" content="Wok al momento, delante de ti. Elige base, proteína, verduras y salsa. Rambla de Fabra i Puig, 3, Sant Andreu, Barcelona.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Hours band -->
+<div class="hours-band">
+  <div class="container">
+    <span class="hb-status"><span class="hb-dot"></span><span data-i18n="hb_status">Abierto ahora · 11:45–23:30 · Todos los días</span></span>
+    <span class="hb-addr"><a href="https://maps.google.com/?q=Rambla+de+Fabra+i+Puig+3+Barcelona" target="_blank" rel="noopener">Rambla de Fabra i Puig, 3 · Sant Andreu, Barcelona</a> — <a href="tel:+34930189201">930 18 92 01</a></span>
+  </div>
+</div>
+
+<!-- Nav -->
+<header class="nav">
+  <div class="container">
+    <a href="#" class="logo">WOK <span>TO</span> BOX</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#build" data-i18n="nav_build">Cómo funciona</a></li>
+      <li><a href="#menu" data-i18n="nav_menu">Menú</a></li>
+      <li><a href="#reviews" data-i18n="nav_reviews">Opiniones</a></li>
+      <li><a href="#find" data-i18n="nav_find">Cómo llegar</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:14px;">
+      <div class="lang-switch">
+        <button data-lang="es" class="active">ES</button>
+        <button data-lang="ca">CA</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <img class="hero-img" src="img/hero-wok-box.jpg" alt="Wok box recién hecho, protagonista">
+  <div class="hero-content">
+    <div class="container">
+      <div class="hero-badge">
+        <span class="stars">★★★★★</span>
+        <span data-i18n="hero_badge">4.6 · 97 reseñas en Google</span>
+      </div>
+      <h1 data-i18n="hero_title">TU WOK,<br><em>A TU MANERA</em></h1>
+      <p class="hero-sub" data-i18n="hero_sub">Base, proteína, verduras y salsa. Elegido por ti, saltado al wok delante de ti. Verduras que se mantienen crujientes, salsa que se queda en la memoria.</p>
+      <div class="hero-ctas">
+        <a href="#build" class="btn btn-flame" data-i18n="hero_cta1">Cómo se monta</a>
+        <a href="#menu" class="btn btn-outline" data-i18n="hero_cta2">Ver precios</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Build your own — signature step board -->
+<section class="section" id="build">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="build_eyebrow">El sistema</span>
+      <h2 data-i18n="build_title">CUATRO PASOS, UN WOK</h2>
+      <p data-i18n="build_desc">Nada precocinado. Cada wok se monta al pedirlo y se saltea en el momento, a fuego vivo, delante de ti.</p>
+    </div>
+
+    <div class="build-board">
+      <div class="step">
+        <div class="step-num">1</div>
+        <span class="step-tag" data-i18n="step1_tag">Base</span>
+        <h3 data-i18n="step1_title">Elige tu base</h3>
+        <div class="chip-list">
+          <div class="chip">Arroz integral</div>
+          <div class="chip">Tallarines udon</div>
+          <div class="chip">Tallarines de huevo</div>
+          <div class="chip">Tallarines pad thai</div>
+          <div class="chip">Fideos de arroz</div>
+          <div class="chip">Fideos yakisoba</div>
+        </div>
+        <div class="step-connector">→</div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <span class="step-tag" data-i18n="step2_tag">Proteína</span>
+        <h3 data-i18n="step2_title">Elige tu proteína</h3>
+        <div class="chip-list">
+          <div class="chip">Pollo</div>
+          <div class="chip">Ternera</div>
+          <div class="chip">Gambas</div>
+          <div class="chip">Langostinos</div>
+          <div class="chip">Tofu</div>
+        </div>
+        <div class="step-connector">→</div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <span class="step-tag" data-i18n="step3_tag">Verduras</span>
+        <h3 data-i18n="step3_title">Elige tus verduras</h3>
+        <div class="chip-list">
+          <div class="chip">Brócoli</div>
+          <div class="chip">Calabacín</div>
+          <div class="chip">Bambú</div>
+          <div class="chip">Cebolla</div>
+          <div class="chip">Champiñones</div>
+          <div class="chip">Brotes de soja</div>
+          <div class="chip">Pimiento · Zanahoria · Col</div>
+          <div class="chip">Edamame</div>
+        </div>
+        <div class="step-connector">→</div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <span class="step-tag" data-i18n="step4_tag">Salsa</span>
+        <h3 data-i18n="step4_title">Elige tu salsa</h3>
+        <div class="chip-list">
+          <div class="chip">Soja clásica</div>
+          <div class="chip">Curry amarillo</div>
+          <div class="chip">Curry rojo</div>
+          <div class="chip">Agripicante</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="build-note">
+      <span class="dot">●</span>
+      <span data-i18n="build_note">Al wok, al momento — apto para hacerlo vegetariano o vegano en cualquier combinación.</span>
+    </div>
+  </div>
+</section>
+
+<!-- Dish gallery strip -->
+<section class="dish-strip">
+  <div class="dish-strip-grid">
+    <img src="img/dish-veg-toss.jpg" alt="Verduras salteadas al wok, crujientes" loading="lazy">
+    <img src="img/dish-noodles-shrimp.jpg" alt="Fideos con gambas al wok" loading="lazy">
+    <img src="img/dish-wok-cooking.jpg" alt="Wok al fuego, preparación al momento" loading="lazy">
+  </div>
+</section>
+
+<!-- Menu -->
+<section class="section" id="menu">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="menu_eyebrow">Precios</span>
+      <h2 data-i18n="menu_title">LA CARTA</h2>
+      <p data-i18n="menu_desc">El wok al gusto se cobra por base elegida (incluye salsa y salteado). Los especiales Box vienen ya montados por la casa.</p>
+    </div>
+
+    <div class="menu-grid">
+      <div class="menu-col">
+        <h3 data-i18n="menu_col1">Wok al gusto — bases</h3>
+        <div class="menu-item"><div><span class="mi-name">Arroz integral</span><span class="mi-desc" data-i18n="menu_rice_desc">Incluye salsa de soja</span></div><span class="mi-price">7,95€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Tallarines udon</span><span class="mi-desc" data-i18n="menu_udon_desc">Con verduras frescas y huevo</span></div><span class="mi-price">7,35€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Tallarines de huevo</span></div><span class="mi-price">7,15€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Tallarines pad thai</span></div><span class="mi-price">7,15€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Fideos de arroz</span></div><span class="mi-price">7,15€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Fideos yakisoba</span></div><span class="mi-price">7,15€</span></div>
+        <div class="menu-item"><div><span class="mi-name" data-i18n="menu_mixveg">Verduras mixtas</span><span class="mi-desc">Brócoli, calabacín, bambú, cebolla, champiñones, brotes de soja, pimiento, zanahoria y col</span></div><span class="mi-price">7,35€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Edamame</span></div><span class="mi-price">4,50€</span></div>
+      </div>
+
+      <div class="menu-col">
+        <h3 data-i18n="menu_col2">Especiales Box</h3>
+        <div class="menu-item"><div><span class="mi-name">Wok de pollo</span></div><span class="mi-price">9,90€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Wok de ternera</span></div><span class="mi-price">10,50€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Pollo al curry amarillo</span></div><span class="mi-price">10,50€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Wok de tofu</span></div><span class="mi-price">10,50€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Ternera agripicante</span></div><span class="mi-price">10,95€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Pollo con almendras</span></div><span class="mi-price">10,95€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Ternera al curry rojo</span></div><span class="mi-price">10,95€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Wok de gambas</span></div><span class="mi-price">12,50€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Langostinos al curry</span></div><span class="mi-price">12,95€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Sopa de ramen</span></div><span class="mi-price">8,95€</span></div>
+        <div class="menu-item"><div><span class="mi-name">Ensalada wakame</span></div><span class="mi-price">4,50€</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section class="section section-alt" id="reviews">
+  <div class="container">
+    <div class="reviews-top">
+      <div class="rating-block">
+        <span class="rating-num">4.6</span>
+        <div class="rating-meta">
+          <div class="stars">★★★★★</div>
+          <div class="rc" data-i18n="reviews_count">97 reseñas en Google</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-cards">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p data-i18n="review1">"Perfectamente cocinado, justo lo que me apetecía. Las verduras seguían crujientes, la salsa estaba impresionante y lo hicieron al momento."</p>
+        <div class="rc-author">— Miki O., Google</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p data-i18n="review2">"Local pequeño, limpio y acogedor. Precios razonables y el servicio es rapidísimo aunque haya cola."</p>
+        <div class="rc-author">— Google Reviews</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p data-i18n="review3">"La salsa es lo que lo cambia todo. Te dejan montar tu combinación y no fallan ni una vez."</p>
+        <div class="rc-author">— Google Reviews</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Find us -->
+<section class="section" id="find">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="find_eyebrow">Visítanos</span>
+      <h2 data-i18n="find_title">CÓMO LLEGAR</h2>
+    </div>
+
+    <div class="find-grid">
+      <div class="find-info">
+        <div class="find-photos">
+          <img src="img/facade-night.jpg" alt="Fachada de Wok To Box, Sant Andreu" loading="lazy">
+          <img src="img/interior-counter.jpg" alt="Interior de Wok To Box" loading="lazy">
+        </div>
+        <div class="fi-row">
+          <div class="fi-label" data-i18n="find_addr_label">Dirección</div>
+          <div class="fi-value">Rambla de Fabra i Puig, 3<br>08030 Sant Andreu, Barcelona</div>
+        </div>
+        <div class="fi-row">
+          <div class="fi-label" data-i18n="find_hours_label">Horario</div>
+          <div class="fi-value" data-i18n="find_hours_value">Todos los días, 11:45–23:30</div>
+        </div>
+        <div class="fi-row">
+          <div class="fi-label" data-i18n="find_phone_label">Teléfono</div>
+          <div class="fi-value"><a href="tel:+34930189201">930 18 92 01</a></div>
+        </div>
+        <a href="https://maps.google.com/?q=Rambla+de+Fabra+i+Puig+3+Barcelona" target="_blank" rel="noopener" class="btn btn-flame" data-i18n="find_cta">Cómo llegar</a>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://maps.google.com/maps?q=Rambla%20de%20Fabra%20i%20Puig%203%2C%20Barcelona&t=&z=16&ie=UTF8&iwloc=&output=embed" loading="lazy" allowfullscreen title="Mapa Wok To Box"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="f-logo">WOK TO BOX</div>
+    <div class="f-meta">Rambla de Fabra i Puig, 3 · Sant Andreu, Barcelona</div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
